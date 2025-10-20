@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+  <meta charset="utf-8">
+  <title>التطبيقات</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="myFunctions.js"></script>
+  </head>
+<body>
+  <header class="top"><h1>قائمة التطبيقات</h1></header>
+  <nav class="navbar" aria-label="التنقل الرئيسي">
+    <a href="Index.html">الرئيسية</a>
+    <a href="apps.html">التطبيقات</a>
+    <a href="add_app.html">إضافة تطبيق</a>
+    <a href="AboutUs.html">من نحن</a>
+  </nav>
+  <main class="container">
+    <section class="card">
+      <div class="table-wrap">
+        <table id="appsTable">
+          <thead>
+            <tr>
+              <th>الرقم</th>
+              <th>اسم التطبيق</th>
+              <th>الشركة</th>
+              <th>المجال</th>
+              <th>مجاني/غير مجاني</th>
+              <th>تفاصيل</th>
+            </tr>
+          </thead>
+          <tbody id="appsBody"></tbody>
+        </table>
+      </div>
+      <div class="actions">
+        <button onclick="location.href='add_app.html'">إضافة تطبيق جديد</button>
+        <button onclick="resetSeed()">إعادة التعيين</button>
+      </div>
+    </section>
+  </main>
+ </body>
+</html>

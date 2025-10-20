@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ар" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>إضافة تطبيق</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="myFunctions.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1>إضافة تطبيق جديد</h1>
+  </header>
+  <nav class="navbar" aria-label="التنقل الرئيسي">
+    <a href="Index.html">الرئيسية</a>
+    <a href="apps.html">التطبيقات</a>
+    <a href="add_app.html">إضافة تطبيق</a>
+    <a href="AboutUs.html">من نحن</a>
+  </nav>
+  <main class="container">
+    <section class="card">
+      <form id="addForm">
+        <div class="row">
+          <label>اسم التطبيق (إنجليزي بدون فراغات)</label>
+          <input id="name" pattern="[A-Za-z]+" required>
+        </div>
+        <div class="row">
+          <label>الشركة (إنجليزي)</label>
+          <input id="company" pattern="[A-Za-z ]+" required>
+        </div>
+        <div class="row">
+          <label>الموقع (URL)</label>
+          <input id="website" type="url" required>
+        </div>
+        <div class="row inline">
+          <div>
+            <label>مجال الاستخدام</label>
+            <select id="field">
+              <option>Education</option>
+              <option>Robotics</option>
+              <option>E-Commerce</option>
+            </select>
+          </div>
+          <div>
+            <label>مجاني؟</label>
+            <select id="isFree">
+              <option value="Free">Free</option>
+              <option value="Paid">Paid</option>
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <label>شرح مختصر</label>
+          <textarea id="desc" rows="4"></textarea>
+        </div>
+        <div class="actions">
+          <button type="submit">إرسال</button>
+          <button type="reset">إعادة</button>
+          <button type="button" onclick="location.href='apps.html'">إلغاء</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+
+</html>
